@@ -4,9 +4,6 @@ This project contains KiCad schematic and footprint components use throughout my
 # Support Open Source
 If you're going to use my free projects please consider sponsoring my work. Thanks!
 
-- [Github Sponsor](https://github.com/sponsors/db-electronics)
-- [Pateron](https://patreon.com/dbelectronics)
-
 # Copyright and Disclaimer
 Copyright: René Richard
 
